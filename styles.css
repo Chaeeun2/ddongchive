@@ -1,0 +1,112 @@
+@font-face {
+  font-family: "SM KMyoungJo";
+  src: url("./SM KMyoungJo.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background: #4c240a;
+  width: 100vw;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-family: "SM KMyoungJo", sans-serif !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+p {
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: nowrap;
+  justify-content: center;
+  max-width: 90vw;
+  margin: 0 auto;
+}
+
+.ddong {
+  font-size: 60rem;
+  line-height: 1;
+  display: inline-block;
+}
+
+.text_left,
+.text_right {
+  font-size: 5rem;
+  letter-spacing: -0.02em;
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  word-break: keep-all;
+  line-height: 1.4;
+  max-width: 60vw;
+  width: auto;
+}
+
+.text_left {
+  text-align: right;
+}
+
+.text_right {
+  text-align: left;
+}
+
+@media (max-width: 1440px) {
+  .ddong {
+    font-size: 40rem;
+  }
+
+  .text_left,
+  .text_right {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .ddong {
+    font-size: 30rem;
+  }
+
+  .text_left,
+  .text_right {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ddong {
+    font-size: 30rem;
+  }
+
+  .text_left,
+  .text_right {
+    font-size: 3rem;
+    text-align: center;
+    max-width: 75vw !important;
+    white-space: normal !important;
+    word-break: keep-all !important;
+  }
+
+  .text_right {
+    margin-top: 20px;
+  }
+}
